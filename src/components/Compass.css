@@ -1,0 +1,73 @@
+.compass {
+  position: relative;
+  background-color: #aaa;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 10px solid #333;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+  transform-origin: center center;
+  transform: rotate(calc(-1deg * var(--degrees)));
+
+  transition: transform 1s ease-in-out;
+}
+
+.compass>.tick {
+  position: absolute;
+  top: 0;
+  left: 50%;
+
+  background-color: #000;
+  width: 1px;
+  height: 10px;
+
+  transform-origin: center 150px;
+  transform: rotate(calc(18deg * var(--i))) translateY(10px);
+}
+
+.compass>.tick[data-cardinal] {
+  height: 20px;
+}
+
+.compass>.tick[data-cardinal]::after {
+  position: absolute;
+  top: 2em;
+  content: attr(data-cardinal);
+  color: black;
+
+  /* Hack to centre the contents */
+  left: -100px;
+  width: 200px;
+  text-align: center;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  background-color: #000;
+  width: 2px;
+  height: 40%;
+
+  transform-origin: center top;
+  transform: rotate(calc(180deg + 1deg * var(--degrees)));
+}
+
+.arrow::after {
+  display: block;
+  width: 20px;
+  height: 10px;
+
+  position: relative;
+  top: calc(100% - 0.5em);
+  left: 2px;
+
+  transform: rotate(90deg);
+  content: '>';
+  color: black;
+
+  font-weight: bold;
+  font-size: 120%;
+}

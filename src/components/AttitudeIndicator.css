@@ -1,0 +1,37 @@
+.adi-container {
+  position: relative;
+
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 10px solid #333;
+  background-color: skyblue;
+
+  display: flex;
+  align-items: flex-end;
+
+  overflow: hidden;
+
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.adi-fill {
+  width: 100%;
+  /* set by JS */
+  height: 0;
+  background-color: yellowgreen;
+  transition: height 0.5s ease-in-out;
+}
+
+.adi-hud {
+  position: absolute;
+  width: 20%;
+  height: 20%;
+  top: 40%;
+  left: 40%;
+
+  background-image:
+    radial-gradient(transparent 20px, white 21.5px, transparent 23px),
+    linear-gradient(transparent calc(50% - 1px), white calc(50% + 1px), transparent 0),
+    linear-gradient(90deg, transparent calc(50% - 1px), white calc(50% + 1px), transparent 0);
+}

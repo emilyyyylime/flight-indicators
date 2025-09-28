@@ -1,0 +1,17 @@
+.number-input {
+  background-color: #333;
+  border-radius: 20px;
+
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.number-input>* {
+  margin-bottom: 15px;
+}
+
+.number-input>*:last-child {
+  margin-bottom: 0;
+}
